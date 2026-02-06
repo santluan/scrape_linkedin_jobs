@@ -1,2 +1,2 @@
-# Scraping Linkedin Jobs
+# Streamlit App - Scraping Linkedin Jobs
 Project to scrape and analyse Linkedin Jobs using Streamlit library
